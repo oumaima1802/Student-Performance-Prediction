@@ -1,0 +1,6 @@
+,Exam_Score,Exam_Score,Hours_Studied,Hours_Studied,Attendance,Attendance,Previous_Scores,Previous_Scores
+,count,mean,count,mean,count,mean,count,mean
+Cluster,,,,,,,,
+0,2084,67.86,2084,16.95,2084,87.98,2084,69.37
+1,2329,67.85,2329,22.26,2329,78.47,2329,86.04
+2,2194,65.99,2194,20.42,2194,73.97,2194,68.84
